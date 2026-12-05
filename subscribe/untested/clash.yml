@@ -38,20 +38,76 @@ dns:
   - https://1.1.1.1/dns-query
   - https://1.0.0.1/dns-query
 proxies:
-- type: tuic
+- type: hysteria
   name: 🇺🇸_US_美国_IPV4
-  server: quick2.634570.xyz
-  port: 33556
-  uuid: 4aa8b639-21ab-45df-acf3-1b9f9a605e35
-  password: alvin9999.com
+  server: 137.175.82.42
+  port: 20022
+  password: dongtaiwang.com
   tls: true
-  servername: quick2.634570.xyz
-  sni: quick2.634570.xyz
-  skip-cert-verify: false
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
   alpn:
   - h3
-  congestion-controller: cubic
-  udp-relay-mode: native
+  up: '20'
+  down: '20'
+  auth-str: dongtaiwang.com
+- type: hysteria
+  name: 🇺🇸_US_美国_IPV4 (2)
+  server: 137.175.82.41
+  port: 20022
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- type: hysteria
+  name: 🇺🇸_US_美国_IPV4 (3)
+  server: 38.6.222.132
+  port: 11008
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- type: hysteria
+  name: 🇺🇸_US_美国_IPV4 (4)
+  server: 38.6.222.131
+  port: 11008
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- type: hysteria
+  name: 🇫🇷_FR_法国_IPV4
+  server: 62.210.124.132
+  port: 24667
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
 - alterId: 0
   cipher: auto
   name: 防范境外势力渗透
@@ -174,7 +230,7 @@ proxies:
   sni: www.microsoft.com
   type: hysteria2
   udp: true
-- name: '@OutlineReleasedKey #3'
+- name: '@OutlineReleasedKey #1'
   password: 89a4df1a-9b59-42e9-8dea-f859b0161d29
   port: 443
   server: 94.183.170.54
@@ -206,27 +262,6 @@ proxies:
   sni: 171.22.183.158
   tls: false
   type: hysteria2
-- name: '@VPsave'
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  port: 42848
-  server: 91.211.27.231
-  tls: false
-  type: hysteria2
-- name: 'Channel : @Daily_Configs'
-  password: 2394e300-ebf5-11f1-b313-1b16cabe5eff
-  port: 8444
-  server: 50.7.196.235
-  sni: apkaz-2.bosx.net
-  tls: false
-  type: hysteria2
-- name: '@OutlineReleasedKey'
-  password: 549766c3-fa5f-471e-8031-ffc1f8d5064f
-  port: 24403
-  server: 94.183.164.119
-  skip-cert-verify: false
-  sni: docs.blog-forme.ru
-  tls: false
-  type: hysteria2
 - name: Telegram:@v2rayng3
   obfs: salamander
   obfs-password: uw9b2qq5rx
@@ -247,18 +282,6 @@ proxies:
   sni: dash.mahdighofran.xyz
   tls: false
   type: hysteria2
-- alpn:
-  - h3
-  name: '@mehrosaboran'
-  obfs: salamander
-  obfs-password: qrl-03E8Q6JaUlAkOPHXQBwN
-  password: 74bec046f0004aa5bc280ecc4ab50465
-  port: 443
-  server: 216.73.157.142
-  skip-cert-verify: false
-  sni: 216.73.157.142
-  tls: false
-  type: hysteria2
 - name: '@appsooner کانال تلگرام 🕊️'
   obfs: salamander
   obfs-password: qrl-03E8Q6JaUlAkOPHXQBwN
@@ -277,26 +300,34 @@ proxies:
   sni: www.bing.com
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #1'
+- name: '@OutlineReleasedKey'
   password: 7ltdv0p-ThUzWHLNKwejOnmWRVfgq7gswzL34GP_7n8
   port: 443
   server: 48.102.229.114
   sni: der.substituteme.space
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #2'
-  password: 7ltdv0p-ThUzWHLNKwejOnmWRVfgq7gswzL34GP_7n8
+- name: '@VPsave'
+  password: 8bb68d04-6973-11ee-b518-f23c9164ca5d
   port: 443
-  server: der.substituteme.space
-  skip-cert-verify: false
-  sni: der.substituteme.space
+  server: fc05feb7-tmm5c0-tpv2b9-1o8ak.hk3.hyhuawei.com
+  skip-cert-verify: true
+  sni: fc05feb7-tmm5c0-tpv2b9-1o8ak.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #4'
+- name: '@OutlineReleasedKey #2'
   password: 8ea3b839-a364-4402-992d-aa6b5d3d2166
   port: 4444
   server: 48.102.214.173
   sni: fl1.edgeport.cloud
+  tls: false
+  type: hysteria2
+- name: '@vasl_bashim #1'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.113
+  skip-cert-verify: false
+  sni: mother-earth.fyi
   tls: false
   type: hysteria2
 - name: 🛜33@oneclickvpnkeys
@@ -307,7 +338,7 @@ proxies:
   sni: 'off'
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #5'
+- name: '@OutlineReleasedKey #3'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.38
@@ -317,7 +348,7 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: '@OutlineReleasedKey #6'
+  name: '@OutlineReleasedKey #4'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: uk-tube-01.stre4m.net
@@ -325,7 +356,14 @@ proxies:
   sni: mother-earth.fyi
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #7'
+- name: '@VPsave #1'
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  port: 443
+  server: 2.27.23.242
+  sni: se-reserv.alderfield.apruxdomain.xyz
+  tls: false
+  type: hysteria2
+- name: '@OutlineReleasedKey #5'
   password: Cqx5aT9Zux
   port: 54706
   server: 185.200.199.179
@@ -432,11 +470,26 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: '@VPsave #1'
+- name: '@VPsave #2'
+  password: a4c9b7cc-a816-11ed-9f65-f23c9164ca5d
+  port: 443
+  server: 120f2c88-tpneo0-tsr0v9-4lg6.hk3.hyhuawei.com
+  sni: 120f2c88-tpneo0-tsr0v9-4lg6.hk3.hyhuawei.com
+  tls: false
+  type: hysteria2
+- name: '@VPsave #3'
   password: aed1cc24-351d-11ef-ba52-f23c9164ca5d
   port: 443
   server: 00cd2fb5-tpneo0-u6diit-1rfon.hk3.hyhuawei.com
   sni: 00cd2fb5-tpneo0-u6diit-1rfon.hk3.hyhuawei.com
+  tls: false
+  type: hysteria2
+- name: '@VPsave #4'
+  password: aed1cc24-351d-11ef-ba52-f23c9164ca5d
+  port: 443
+  server: b503b615-tm96o0-tne5x4-1rfon.hk3.hyhuawei.com
+  skip-cert-verify: true
+  sni: b503b615-tm96o0-tne5x4-1rfon.hk3.hyhuawei.com
   tls: false
   type: hysteria2
 - name: '@KAFING_2'
@@ -466,7 +519,7 @@ proxies:
   sni: speedtestmark.com
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #8'
+- name: '@OutlineReleasedKey #6'
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: promo.betust.net
@@ -483,11 +536,7 @@ proxies:
   sni: nas.aizhzo.com
   tls: false
   type: hysteria2
-- alpn:
-  - h3
-  - h2
-  - http/1.1
-  name: '@VPsave #2'
+- name: '🇭🇰 香港 | HKG #2'
   password: ePPsH1bMFD
   port: 50541
   server: 23.141.172.229
@@ -496,14 +545,14 @@ proxies:
   tls: false
   type: hysteria2
 - client-fingerprint: chrome
-  name: '@OutlineReleasedKey #9'
+  name: '@OutlineReleasedKey #7'
   password: fb721937-6284-4892-9cbd-c3ba2cb66b4a
   port: 443
   server: 5.35.89.180
   sni: 5-35-89-180.sslip.io
   tls: false
   type: hysteria2
-- name: '@vasl_bashim #2'
+- name: '@vasl_bashim #3'
   password: fbc6b9d3-92fe-4937-9e73-5a9a75263a9c
   port: 443
   server: 152.234.218.196
@@ -519,6 +568,13 @@ proxies:
   server: 130.49.161.70
   skip-cert-verify: false
   sni: hy2.aspidnet.xyz
+  tls: false
+  type: hysteria2
+- name: '@VPsave #6'
+  password: self
+  port: 443
+  server: vps.wannian.fun
+  sni: vps.wannian.fun
   tls: false
   type: hysteria2
 - name: 'Telegram@vpnjey #9'
@@ -601,358 +657,94 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- down: ''
-  fingerprint: ''
-  name: 🇺🇸US_1|3.5MB/s
-  obfs: ''
-  obfs-password: ''
-  password: 367513f0
-  port: 10696
-  server: 142.249.78.7
+- auth: YlijfGmWucFyK7CWFSvhzNw9
+  name: 台湾4|@ripaojiedian
+  password: YlijfGmWucFyK7CWFSvhzNw9
+  port: 443
+  server: sky1.tw.fastline0927.com
+  skip-cert-verify: true
+  sni: sky1.tw.fastline0927.com
+  tls: false
+  type: hysteria2
+  udp: true
+- auth: RZFRJEdyQQ3JKgYhzhXjhuX1
+  name: 美国|@ripaojiedian
+  password: RZFRJEdyQQ3JKgYhzhXjhuX1
+  port: 443
+  server: 143.203.81.124
+  skip-cert-verify: true
+  sni: us1.fastline0927.com
+  tls: false
+  type: hysteria2
+  udp: true
+- auth: LYJ3SvPxkqdHy1HvgeJcPfFU
+  name: 韩国2|@ripaojiedian
+  password: LYJ3SvPxkqdHy1HvgeJcPfFU
+  port: 443
+  server: kd1.kr.fastline0927.com
+  skip-cert-verify: true
+  sni: kd1.kr.fastline0927.com
+  tls: false
+  type: hysteria2
+  udp: true
+- auth: h_JYIv3UPQtWnndOyzshsUNJ
+  name: 日本1|@ripaojiedian
+  password: h_JYIv3UPQtWnndOyzshsUNJ
+  port: 443
+  server: cn2.jp.fastline0927.com
+  skip-cert-verify: true
+  sni: cn2.jp.fastline0927.com
+  tls: false
+  type: hysteria2
+  udp: true
+- auth: UTMHi2CdZDhmWKEeBcdL9r3q
+  name: 新加坡2|@ripaojiedian
+  password: UTMHi2CdZDhmWKEeBcdL9r3q
+  port: 443
+  server: 156.59.254.122
+  skip-cert-verify: true
+  sni: sg.zen.fastline0927.com
+  tls: false
+  type: hysteria2
+  udp: true
+- name: 🇩🇪DE_3|3.1MB/s
+  obfs: salamander
+  obfs-password: 01f5c8f2d10e8cc359a207b56f88295abc59ee0250257b73b4491e6bafaa570c
+  password: mGNjLC25Ma
+  port: 42672
+  server: api.live-weather.cloud
+  servername: api.live-weather.cloud
+  skip-cert-verify: false
+  sni: api.live-weather.cloud
+  type: hysteria2
+  udp: true
+- alpn:
+  - h3
+  auth: ePPsH1bMFD
+  name: 🇭🇰 香港 | HKG 2
+  password: ePPsH1bMFD
+  port: 50541
+  server: 23.141.172.229
+  skip-cert-verify: true
+  sni: is1-ssl.mzstatic.com
+  type: hysteria2
+- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  fingerprint: 89:61:86:FE:B2:0C:B7:40:31:87:A4:5F:F3:BD:5D:DC:8B:FB:DD:41:9D:77:9D:55:D7:86:18:9D:36:73:1A:69
+  name: '🇰🇷 韩国 | KOR #1'
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 13.124.59.246
   skip-cert-verify: true
   sni: www.bing.com
-  type: hysteria2
-  up: ''
-- auth: 5a4c13ae-6673-11ee-a149-f23c9164ca5d
-  name: '🇭🇰 香港 | HKG #1'
-  password: 5a4c13ae-6673-11ee-a149-f23c9164ca5d
-  port: 443
-  server: 119.236.249.180
-  skip-cert-verify: true
-  sni: a51e1808-tpneo0-tpda83-1lkbs.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 28213b50-7ed5-11ee-add6-f23c91369f2d
-  name: '🇭🇰 香港 | HKG #2'
-  password: 28213b50-7ed5-11ee-add6-f23c91369f2d
-  port: 443
-  server: 119.236.249.180
-  skip-cert-verify: true
-  sni: afff177b-tpneo0-tqgocx-1plv4.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: a18ef18e-293a-11ef-b76e-f23c91cfbbc9
-  name: '🇭🇰 香港 | HKG #3'
-  password: a18ef18e-293a-11ef-b76e-f23c91cfbbc9
-  port: 443
-  server: 515f6e39-tpneo0-u1dafb-1ro8s.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 515f6e39-tpneo0-u1dafb-1ro8s.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: d6e1207c-f41a-11ef-9495-f23c91cfbbc9
-  name: '🇭🇰 香港 | HKG #4'
-  password: d6e1207c-f41a-11ef-9495-f23c91cfbbc9
-  port: 443
-  server: 8ba8a203-tpneo0-tzzpok-1sllg.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 8ba8a203-tpneo0-tzzpok-1sllg.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 8bb68d04-6973-11ee-b518-f23c9164ca5d
-  name: '🇭🇰 香港 | HKG #5'
-  password: 8bb68d04-6973-11ee-b518-f23c9164ca5d
-  port: 443
-  server: 0cf86c58-tpneo0-tpv2b9-1o8ak.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 0cf86c58-tpneo0-tpv2b9-1o8ak.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 1cce7df2-251c-11ee-9409-f23c9164ca5d
-  name: '🇭🇰 香港 | HKG #6'
-  password: 1cce7df2-251c-11ee-9409-f23c9164ca5d
-  port: 443
-  server: 119.236.249.180
-  skip-cert-verify: true
-  sni: 19b31441-tpneo0-ttx5yr-1j0y6.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 20f87b02-0eaa-11eb-8684-f23c913c8d2b
-  name: '🇭🇰 香港 | HKG #7'
-  password: 20f87b02-0eaa-11eb-8684-f23c913c8d2b
-  port: 443
-  server: 7bc65a80-tpneo0-tphvvu-gacy.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 7bc65a80-tpneo0-tphvvu-gacy.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: a2313fba-74a6-11ed-a8bf-f23c91cfbbc9
-  name: '🇭🇰 香港 | HKG #8'
-  password: a2313fba-74a6-11ed-a8bf-f23c91cfbbc9
-  port: 443
-  server: 119.236.249.180
-  skip-cert-verify: true
-  sni: 7fd7c72c-tlsio0-trg4wh-z65w.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 6857f1bc-f27b-11ea-87ad-f23c913c8d2b
-  name: '🇭🇰 香港 | HKG #9'
-  password: 6857f1bc-f27b-11ea-87ad-f23c913c8d2b
-  port: 443
-  server: 119.236.249.180
-  skip-cert-verify: true
-  sni: ef9e35ce-tpneo0-tzxeoy-hns7.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: bdf3e15e-c64c-11ea-82ef-f23c9164ca5d
-  name: '🇭🇰 香港 | HKG #10'
-  password: bdf3e15e-c64c-11ea-82ef-f23c9164ca5d
-  port: 443
-  server: 119.236.249.180
-  skip-cert-verify: true
-  sni: ef5e3182-tpneo0-tsdg75-tlhh.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 336501b6-51d2-11ee-a993-f23c9164ca5d
-  name: '🇭🇰 香港 | HKG #11'
-  password: 336501b6-51d2-11ee-a993-f23c9164ca5d
-  port: 443
-  server: 119.236.249.180
-  skip-cert-verify: true
-  sni: d16ed1e3-tpneo0-uaf248-1c9em.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 8f99107c-f091-11ee-9935-f23c9164ca5d
-  name: '🇭🇰 香港 | HKG #12'
-  password: 8f99107c-f091-11ee-9935-f23c9164ca5d
-  port: 443
-  server: 2e0c62b2-tpneo0-tvh2gy-1qzi1.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 2e0c62b2-tpneo0-tvh2gy-1qzi1.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 6ddb6a68-d5f5-ca30-3943-cf0c9876d50c
-  name: '🇭🇰 香港 | HKG #14'
-  password: 6ddb6a68-d5f5-ca30-3943-cf0c9876d50c
-  port: 443
-  server: 119.236.249.180
-  skip-cert-verify: true
-  sni: 1749fd7b-tnlc00-u6l8xy-g43g.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 40639730-e027-11ea-87ad-f23c913c8d2b
-  name: '🇭🇰 香港 | HKG #15'
-  password: 40639730-e027-11ea-87ad-f23c913c8d2b
-  port: 443
-  server: 119.236.249.180
-  skip-cert-verify: true
-  sni: e310c2d4-tpneo0-tsr0am-z93q.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 3bd247a8-993e-11ec-a8bf-f23c91cfbbc9
-  name: '🇭🇰 香港 | HKG #16'
-  password: 3bd247a8-993e-11ec-a8bf-f23c91cfbbc9
-  port: 443
-  server: feaef557-tpneo0-u4ai7k-z7a1.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: feaef557-tpneo0-u4ai7k-z7a1.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 40639730-e027-11ea-87ad-f23c913c8d2b
-  name: '🇭🇰 香港 | HKG #17'
-  password: 40639730-e027-11ea-87ad-f23c913c8d2b
-  port: 443
-  server: e310c2d4-tpneo0-tsr0am-z93q.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: e310c2d4-tpneo0-tsr0am-z93q.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: f7d95364-607b-11ee-93af-f23c91369f2d
-  name: '🇭🇰 香港 | HKG #18'
-  password: f7d95364-607b-11ee-93af-f23c91369f2d
-  port: 443
-  server: 4be94ac1-tpneo0-tv7zgh-1ijh5.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 4be94ac1-tpneo0-tv7zgh-1ijh5.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: d6abdbda-fe9d-11ec-bb74-f23c9164ca5d
-  name: '🇭🇰 香港 | HKG #19'
-  password: d6abdbda-fe9d-11ec-bb74-f23c9164ca5d
-  port: 443
-  server: 119.236.249.180
-  skip-cert-verify: true
-  sni: 2aaf7d84-tpneo0-tw661e-1isea.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 31676725-b0fd-fed2-c857-2da8ce5a6e4f
-  name: '🇭🇰 香港 | HKG #20'
-  password: 31676725-b0fd-fed2-c857-2da8ce5a6e4f
-  port: 443
-  server: 119.236.249.180
-  skip-cert-verify: true
-  sni: 0140873d-tpp9c0-tuu6ec-jjv2.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 367e233c-2f54-11ee-9ae1-f23c9164ca5d
-  name: '🇭🇰 香港 | HKG #22'
-  password: 367e233c-2f54-11ee-9ae1-f23c9164ca5d
-  port: 443
-  server: 3ab59154-tpneo0-u093mf-1mina.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 3ab59154-tpneo0-u093mf-1mina.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: bdf3e15e-c64c-11ea-82ef-f23c9164ca5d
-  name: '🇭🇰 香港 | HKG #24'
-  password: bdf3e15e-c64c-11ea-82ef-f23c9164ca5d
-  port: 443
-  server: ef5e3182-tpneo0-tsdg75-tlhh.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: ef5e3182-tpneo0-tsdg75-tlhh.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: af7ddbb2-3567-11ec-bd7c-f23c913c8d2b
-  name: '🇭🇰 香港 | HKG #25'
-  password: af7ddbb2-3567-11ec-bd7c-f23c913c8d2b
-  port: 443
-  server: 52ce849f-tpneo0-u1q5od-t6fv.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 52ce849f-tpneo0-u1q5od-t6fv.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 5c02ab88-7b9c-11ea-8fc9-f23c913c8d2b
-  name: '🇭🇰 香港 | HKG #26'
-  password: 5c02ab88-7b9c-11ea-8fc9-f23c913c8d2b
-  port: 443
-  server: 03c584c0-tlsio0-tvvhcz-tl32.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 03c584c0-tlsio0-tvvhcz-tl32.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: b2c6384c-f63d-11ec-b1b3-f23c91cfbbc9
-  name: '🇭🇰 香港 | HKG #27'
-  password: b2c6384c-f63d-11ec-b1b3-f23c91cfbbc9
-  port: 443
-  server: 016e3bab-tpneo0-tpsg94-1jbj0.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 016e3bab-tpneo0-tpsg94-1jbj0.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 9d80dd14-ac44-11ee-a116-f23c9164ca5d
-  name: '🇭🇰 香港 | HKG #28'
-  password: 9d80dd14-ac44-11ee-a116-f23c9164ca5d
-  port: 443
-  server: 119.236.249.180
-  skip-cert-verify: true
-  sni: 5ad0fc98-tpneo0-twjnjx-1q9g2.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: af7ddbb2-3567-11ec-bd7c-f23c913c8d2b
-  name: '🇭🇰 香港 | HKG #29'
-  password: af7ddbb2-3567-11ec-bd7c-f23c913c8d2b
-  port: 443
-  server: 61b2ab79-tmm5c0-u1q5od-t6fv.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 61b2ab79-tmm5c0-u1q5od-t6fv.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 9d80dd14-ac44-11ee-a116-f23c9164ca5d
-  name: '🇭🇰 香港 | HKG #30'
-  password: 9d80dd14-ac44-11ee-a116-f23c9164ca5d
-  port: 443
-  server: 5ad0fc98-tpneo0-twjnjx-1q9g2.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 5ad0fc98-tpneo0-twjnjx-1q9g2.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: c1785de0-212f-11ef-92aa-f23c9164ca5d
-  name: '🇭🇰 香港 | HKG #31'
-  password: c1785de0-212f-11ef-92aa-f23c9164ca5d
-  port: 443
-  server: 119.236.249.180
-  skip-cert-verify: true
-  sni: d86b403e-tpneo0-tyn7s3-1q3dm.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: e1dee7c0-cff7-11eb-a8bf-f23c91cfbbc9
-  name: '🇭🇰 香港 | HKG #32'
-  password: e1dee7c0-cff7-11eb-a8bf-f23c91cfbbc9
-  port: 443
-  server: 119.236.249.180
-  skip-cert-verify: true
-  sni: 6162db56-tpneo0-tqdv24-19xg1.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 2e42c1ee-aaaa-11ec-bb74-f23c9164ca5d
-  name: '🇭🇰 香港 | HKG #33'
-  password: 2e42c1ee-aaaa-11ec-bb74-f23c9164ca5d
-  port: 443
-  server: 5a0dd205-tpneo0-twnp5a-ahsb.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 5a0dd205-tpneo0-twnp5a-ahsb.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: adbd0a82-3336-11ed-bd7c-f23c913c8d2b
-  name: '🇭🇰 香港 | HKG #34'
-  password: adbd0a82-3336-11ed-bd7c-f23c913c8d2b
-  port: 443
-  server: 232e1831-tpneo0-truoje-1uni.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 232e1831-tpneo0-truoje-1uni.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: ba64cdc5-c79a-326d-8e63-6903be8183a1
-  name: '🇭🇰 香港 | HKG #35'
-  password: ba64cdc5-c79a-326d-8e63-6903be8183a1
-  port: 443
-  server: 794d4001-tpneo0-tqc4dn-2rrb.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 794d4001-tpneo0-tqc4dn-2rrb.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 336501b6-51d2-11ee-a993-f23c9164ca5d
-  name: '🇭🇰 香港 | HKG #36'
-  password: 336501b6-51d2-11ee-a993-f23c9164ca5d
-  port: 443
-  server: d16ed1e3-tpneo0-uaf248-1c9em.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: d16ed1e3-tpneo0-uaf248-1c9em.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: e1dee7c0-cff7-11eb-a8bf-f23c91cfbbc9
-  name: '🇭🇰 香港 | HKG #37'
-  password: e1dee7c0-cff7-11eb-a8bf-f23c91cfbbc9
-  port: 443
-  server: 6162db56-tpneo0-tqdv24-19xg1.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 6162db56-tpneo0-tqdv24-19xg1.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 3437f34e-1b77-11eb-8684-f23c913c8d2b
-  name: '🇭🇰 香港 | HKG #38'
-  password: 3437f34e-1b77-11eb-8684-f23c913c8d2b
-  port: 443
-  server: dbf9ecf7-tpneo0-unh4sc-xm0q.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: dbf9ecf7-tpneo0-unh4sc-xm0q.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 6d4abac0-86e6-11ef-83cc-f23c913c8d2b
-  name: '🇭🇰 香港 | HKG #39'
-  password: 6d4abac0-86e6-11ef-83cc-f23c913c8d2b
-  port: 443
-  server: 119.236.249.180
-  skip-cert-verify: true
-  sni: 64d3ec36-tpneo0-tw2fdz-1s824.hk3.hyhuawei.com
   tls: false
   type: hysteria2
 - name: 🇰🇷 韩国 | KOR
-  server: 43.203.236.65
+  server: 13.124.59.246
   port: 443
   type: hysteria2
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
   fingerprint: 89:61:86:FE:B2:0C:B7:40:31:87:A4:5F:F3:BD:5D:DC:8B:FB:DD:41:9D:77:9D:55:D7:86:18:9D:36:73:1A:69
-  sni: www.bing.com
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 | SGP
-  server: 54.169.113.141
-  port: 443
-  type: hysteria2
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
   sni: www.bing.com
   skip-cert-verify: true
 proxy-groups:
@@ -962,6 +754,10 @@ proxy-groups:
   - ermao.net | ♻️ 自动选择
   - DIRECT
   - 🇺🇸_US_美国_IPV4
+  - 🇺🇸_US_美国_IPV4 (2)
+  - 🇺🇸_US_美国_IPV4 (3)
+  - 🇺🇸_US_美国_IPV4 (4)
+  - 🇫🇷_FR_法国_IPV4
   - 防范境外势力渗透
   - '防范境外势力渗透 #1'
   - '防范境外势力渗透 #2'
@@ -975,25 +771,23 @@ proxy-groups:
   - https://alvin9999.com
   - 'https://alvin9999.com #1'
   - 'https://alvin9999.com #2'
-  - '@OutlineReleasedKey #3'
+  - '@OutlineReleasedKey #1'
   - 🇩🇪 1@exclavevpn
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
   - '@vasl_bashim'
-  - '@VPsave'
-  - 'Channel : @Daily_Configs'
-  - '@OutlineReleasedKey'
   - Telegram:@v2rayng3
   - '@v2ray_phoenix'
-  - '@mehrosaboran'
   - '@appsooner کانال تلگرام 🕊️'
   - 🇸🇬214601 | ⚡️Telegram = t.me/v...
-  - '@OutlineReleasedKey #1'
+  - '@OutlineReleasedKey'
+  - '@VPsave'
   - '@OutlineReleasedKey #2'
-  - '@OutlineReleasedKey #4'
+  - '@vasl_bashim #1'
   - 🛜33@oneclickvpnkeys
+  - '@OutlineReleasedKey #3'
+  - '@OutlineReleasedKey #4'
+  - '@VPsave #1'
   - '@OutlineReleasedKey #5'
-  - '@OutlineReleasedKey #6'
-  - '@OutlineReleasedKey #7'
   - 🩵+@Azarakhsh_Proxy+🩷
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
@@ -1004,16 +798,19 @@ proxy-groups:
   - 'Telegram@vpnjey #6'
   - 'Telegram@vpnjey #7'
   - 'Telegram@vpnjey #8'
-  - '@VPsave #1'
+  - '@VPsave #2'
+  - '@VPsave #3'
+  - '@VPsave #4'
   - '@KAFING_2'
   - '@KAFING_2 #2'
   - 🛜39@oneclickvpnkeys
-  - '@OutlineReleasedKey #8'
+  - '@OutlineReleasedKey #6'
   - '@ConfigV2RayNG 🇭🇰'
-  - '@VPsave #2'
-  - '@OutlineReleasedKey #9'
-  - '@vasl_bashim #2'
+  - '🇭🇰 香港 | HKG #2'
+  - '@OutlineReleasedKey #7'
+  - '@vasl_bashim #3'
   - '@confiig_hub #1'
+  - '@VPsave #6'
   - 'Telegram@vpnjey #9'
   - 'Telegram@vpnjey #10'
   - 'Telegram@vpnjey #11'
@@ -1022,49 +819,23 @@ proxy-groups:
   - 'Telegram@vpnjey #14'
   - 'Telegram@vpnjey #15'
   - 'Telegram@vpnjey #16'
-  - 🇺🇸US_1|3.5MB/s
-  - '🇭🇰 香港 | HKG #1'
-  - '🇭🇰 香港 | HKG #2'
-  - '🇭🇰 香港 | HKG #3'
-  - '🇭🇰 香港 | HKG #4'
-  - '🇭🇰 香港 | HKG #5'
-  - '🇭🇰 香港 | HKG #6'
-  - '🇭🇰 香港 | HKG #7'
-  - '🇭🇰 香港 | HKG #8'
-  - '🇭🇰 香港 | HKG #9'
-  - '🇭🇰 香港 | HKG #10'
-  - '🇭🇰 香港 | HKG #11'
-  - '🇭🇰 香港 | HKG #12'
-  - '🇭🇰 香港 | HKG #14'
-  - '🇭🇰 香港 | HKG #15'
-  - '🇭🇰 香港 | HKG #16'
-  - '🇭🇰 香港 | HKG #17'
-  - '🇭🇰 香港 | HKG #18'
-  - '🇭🇰 香港 | HKG #19'
-  - '🇭🇰 香港 | HKG #20'
-  - '🇭🇰 香港 | HKG #22'
-  - '🇭🇰 香港 | HKG #24'
-  - '🇭🇰 香港 | HKG #25'
-  - '🇭🇰 香港 | HKG #26'
-  - '🇭🇰 香港 | HKG #27'
-  - '🇭🇰 香港 | HKG #28'
-  - '🇭🇰 香港 | HKG #29'
-  - '🇭🇰 香港 | HKG #30'
-  - '🇭🇰 香港 | HKG #31'
-  - '🇭🇰 香港 | HKG #32'
-  - '🇭🇰 香港 | HKG #33'
-  - '🇭🇰 香港 | HKG #34'
-  - '🇭🇰 香港 | HKG #35'
-  - '🇭🇰 香港 | HKG #36'
-  - '🇭🇰 香港 | HKG #37'
-  - '🇭🇰 香港 | HKG #38'
-  - '🇭🇰 香港 | HKG #39'
+  - 台湾4|@ripaojiedian
+  - 美国|@ripaojiedian
+  - 韩国2|@ripaojiedian
+  - 日本1|@ripaojiedian
+  - 新加坡2|@ripaojiedian
+  - 🇩🇪DE_3|3.1MB/s
+  - 🇭🇰 香港 | HKG 2
+  - '🇰🇷 韩国 | KOR #1'
   - 🇰🇷 韩国 | KOR
-  - 🇸🇬 新加坡 | SGP
 - name: ermao.net | ♻️ 自动选择
   type: url-test
   proxies:
   - 🇺🇸_US_美国_IPV4
+  - 🇺🇸_US_美国_IPV4 (2)
+  - 🇺🇸_US_美国_IPV4 (3)
+  - 🇺🇸_US_美国_IPV4 (4)
+  - 🇫🇷_FR_法国_IPV4
   - 防范境外势力渗透
   - '防范境外势力渗透 #1'
   - '防范境外势力渗透 #2'
@@ -1078,25 +849,23 @@ proxy-groups:
   - https://alvin9999.com
   - 'https://alvin9999.com #1'
   - 'https://alvin9999.com #2'
-  - '@OutlineReleasedKey #3'
+  - '@OutlineReleasedKey #1'
   - 🇩🇪 1@exclavevpn
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
   - '@vasl_bashim'
-  - '@VPsave'
-  - 'Channel : @Daily_Configs'
-  - '@OutlineReleasedKey'
   - Telegram:@v2rayng3
   - '@v2ray_phoenix'
-  - '@mehrosaboran'
   - '@appsooner کانال تلگرام 🕊️'
   - 🇸🇬214601 | ⚡️Telegram = t.me/v...
-  - '@OutlineReleasedKey #1'
+  - '@OutlineReleasedKey'
+  - '@VPsave'
   - '@OutlineReleasedKey #2'
-  - '@OutlineReleasedKey #4'
+  - '@vasl_bashim #1'
   - 🛜33@oneclickvpnkeys
+  - '@OutlineReleasedKey #3'
+  - '@OutlineReleasedKey #4'
+  - '@VPsave #1'
   - '@OutlineReleasedKey #5'
-  - '@OutlineReleasedKey #6'
-  - '@OutlineReleasedKey #7'
   - 🩵+@Azarakhsh_Proxy+🩷
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
@@ -1107,16 +876,19 @@ proxy-groups:
   - 'Telegram@vpnjey #6'
   - 'Telegram@vpnjey #7'
   - 'Telegram@vpnjey #8'
-  - '@VPsave #1'
+  - '@VPsave #2'
+  - '@VPsave #3'
+  - '@VPsave #4'
   - '@KAFING_2'
   - '@KAFING_2 #2'
   - 🛜39@oneclickvpnkeys
-  - '@OutlineReleasedKey #8'
+  - '@OutlineReleasedKey #6'
   - '@ConfigV2RayNG 🇭🇰'
-  - '@VPsave #2'
-  - '@OutlineReleasedKey #9'
-  - '@vasl_bashim #2'
+  - '🇭🇰 香港 | HKG #2'
+  - '@OutlineReleasedKey #7'
+  - '@vasl_bashim #3'
   - '@confiig_hub #1'
+  - '@VPsave #6'
   - 'Telegram@vpnjey #9'
   - 'Telegram@vpnjey #10'
   - 'Telegram@vpnjey #11'
@@ -1125,45 +897,15 @@ proxy-groups:
   - 'Telegram@vpnjey #14'
   - 'Telegram@vpnjey #15'
   - 'Telegram@vpnjey #16'
-  - 🇺🇸US_1|3.5MB/s
-  - '🇭🇰 香港 | HKG #1'
-  - '🇭🇰 香港 | HKG #2'
-  - '🇭🇰 香港 | HKG #3'
-  - '🇭🇰 香港 | HKG #4'
-  - '🇭🇰 香港 | HKG #5'
-  - '🇭🇰 香港 | HKG #6'
-  - '🇭🇰 香港 | HKG #7'
-  - '🇭🇰 香港 | HKG #8'
-  - '🇭🇰 香港 | HKG #9'
-  - '🇭🇰 香港 | HKG #10'
-  - '🇭🇰 香港 | HKG #11'
-  - '🇭🇰 香港 | HKG #12'
-  - '🇭🇰 香港 | HKG #14'
-  - '🇭🇰 香港 | HKG #15'
-  - '🇭🇰 香港 | HKG #16'
-  - '🇭🇰 香港 | HKG #17'
-  - '🇭🇰 香港 | HKG #18'
-  - '🇭🇰 香港 | HKG #19'
-  - '🇭🇰 香港 | HKG #20'
-  - '🇭🇰 香港 | HKG #22'
-  - '🇭🇰 香港 | HKG #24'
-  - '🇭🇰 香港 | HKG #25'
-  - '🇭🇰 香港 | HKG #26'
-  - '🇭🇰 香港 | HKG #27'
-  - '🇭🇰 香港 | HKG #28'
-  - '🇭🇰 香港 | HKG #29'
-  - '🇭🇰 香港 | HKG #30'
-  - '🇭🇰 香港 | HKG #31'
-  - '🇭🇰 香港 | HKG #32'
-  - '🇭🇰 香港 | HKG #33'
-  - '🇭🇰 香港 | HKG #34'
-  - '🇭🇰 香港 | HKG #35'
-  - '🇭🇰 香港 | HKG #36'
-  - '🇭🇰 香港 | HKG #37'
-  - '🇭🇰 香港 | HKG #38'
-  - '🇭🇰 香港 | HKG #39'
+  - 台湾4|@ripaojiedian
+  - 美国|@ripaojiedian
+  - 韩国2|@ripaojiedian
+  - 日本1|@ripaojiedian
+  - 新加坡2|@ripaojiedian
+  - 🇩🇪DE_3|3.1MB/s
+  - 🇭🇰 香港 | HKG 2
+  - '🇰🇷 韩国 | KOR #1'
   - 🇰🇷 韩国 | KOR
-  - 🇸🇬 新加坡 | SGP
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -1174,6 +916,10 @@ proxy-groups:
   - ermao.net | ♻️ 自动选择
   - 🎯 全球直连
   - 🇺🇸_US_美国_IPV4
+  - 🇺🇸_US_美国_IPV4 (2)
+  - 🇺🇸_US_美国_IPV4 (3)
+  - 🇺🇸_US_美国_IPV4 (4)
+  - 🇫🇷_FR_法国_IPV4
   - 防范境外势力渗透
   - '防范境外势力渗透 #1'
   - '防范境外势力渗透 #2'
@@ -1187,25 +933,23 @@ proxy-groups:
   - https://alvin9999.com
   - 'https://alvin9999.com #1'
   - 'https://alvin9999.com #2'
-  - '@OutlineReleasedKey #3'
+  - '@OutlineReleasedKey #1'
   - 🇩🇪 1@exclavevpn
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
   - '@vasl_bashim'
-  - '@VPsave'
-  - 'Channel : @Daily_Configs'
-  - '@OutlineReleasedKey'
   - Telegram:@v2rayng3
   - '@v2ray_phoenix'
-  - '@mehrosaboran'
   - '@appsooner کانال تلگرام 🕊️'
   - 🇸🇬214601 | ⚡️Telegram = t.me/v...
-  - '@OutlineReleasedKey #1'
+  - '@OutlineReleasedKey'
+  - '@VPsave'
   - '@OutlineReleasedKey #2'
-  - '@OutlineReleasedKey #4'
+  - '@vasl_bashim #1'
   - 🛜33@oneclickvpnkeys
+  - '@OutlineReleasedKey #3'
+  - '@OutlineReleasedKey #4'
+  - '@VPsave #1'
   - '@OutlineReleasedKey #5'
-  - '@OutlineReleasedKey #6'
-  - '@OutlineReleasedKey #7'
   - 🩵+@Azarakhsh_Proxy+🩷
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
@@ -1216,16 +960,19 @@ proxy-groups:
   - 'Telegram@vpnjey #6'
   - 'Telegram@vpnjey #7'
   - 'Telegram@vpnjey #8'
-  - '@VPsave #1'
+  - '@VPsave #2'
+  - '@VPsave #3'
+  - '@VPsave #4'
   - '@KAFING_2'
   - '@KAFING_2 #2'
   - 🛜39@oneclickvpnkeys
-  - '@OutlineReleasedKey #8'
+  - '@OutlineReleasedKey #6'
   - '@ConfigV2RayNG 🇭🇰'
-  - '@VPsave #2'
-  - '@OutlineReleasedKey #9'
-  - '@vasl_bashim #2'
+  - '🇭🇰 香港 | HKG #2'
+  - '@OutlineReleasedKey #7'
+  - '@vasl_bashim #3'
   - '@confiig_hub #1'
+  - '@VPsave #6'
   - 'Telegram@vpnjey #9'
   - 'Telegram@vpnjey #10'
   - 'Telegram@vpnjey #11'
@@ -1234,51 +981,25 @@ proxy-groups:
   - 'Telegram@vpnjey #14'
   - 'Telegram@vpnjey #15'
   - 'Telegram@vpnjey #16'
-  - 🇺🇸US_1|3.5MB/s
-  - '🇭🇰 香港 | HKG #1'
-  - '🇭🇰 香港 | HKG #2'
-  - '🇭🇰 香港 | HKG #3'
-  - '🇭🇰 香港 | HKG #4'
-  - '🇭🇰 香港 | HKG #5'
-  - '🇭🇰 香港 | HKG #6'
-  - '🇭🇰 香港 | HKG #7'
-  - '🇭🇰 香港 | HKG #8'
-  - '🇭🇰 香港 | HKG #9'
-  - '🇭🇰 香港 | HKG #10'
-  - '🇭🇰 香港 | HKG #11'
-  - '🇭🇰 香港 | HKG #12'
-  - '🇭🇰 香港 | HKG #14'
-  - '🇭🇰 香港 | HKG #15'
-  - '🇭🇰 香港 | HKG #16'
-  - '🇭🇰 香港 | HKG #17'
-  - '🇭🇰 香港 | HKG #18'
-  - '🇭🇰 香港 | HKG #19'
-  - '🇭🇰 香港 | HKG #20'
-  - '🇭🇰 香港 | HKG #22'
-  - '🇭🇰 香港 | HKG #24'
-  - '🇭🇰 香港 | HKG #25'
-  - '🇭🇰 香港 | HKG #26'
-  - '🇭🇰 香港 | HKG #27'
-  - '🇭🇰 香港 | HKG #28'
-  - '🇭🇰 香港 | HKG #29'
-  - '🇭🇰 香港 | HKG #30'
-  - '🇭🇰 香港 | HKG #31'
-  - '🇭🇰 香港 | HKG #32'
-  - '🇭🇰 香港 | HKG #33'
-  - '🇭🇰 香港 | HKG #34'
-  - '🇭🇰 香港 | HKG #35'
-  - '🇭🇰 香港 | HKG #36'
-  - '🇭🇰 香港 | HKG #37'
-  - '🇭🇰 香港 | HKG #38'
-  - '🇭🇰 香港 | HKG #39'
+  - 台湾4|@ripaojiedian
+  - 美国|@ripaojiedian
+  - 韩国2|@ripaojiedian
+  - 日本1|@ripaojiedian
+  - 新加坡2|@ripaojiedian
+  - 🇩🇪DE_3|3.1MB/s
+  - 🇭🇰 香港 | HKG 2
+  - '🇰🇷 韩国 | KOR #1'
   - 🇰🇷 韩国 | KOR
-  - 🇸🇬 新加坡 | SGP
 - name: 📲 电报信息
   type: select
   proxies:
   - ermao.net | 🚀 节点选择
   - 🎯 全球直连
   - 🇺🇸_US_美国_IPV4
+  - 🇺🇸_US_美国_IPV4 (2)
+  - 🇺🇸_US_美国_IPV4 (3)
+  - 🇺🇸_US_美国_IPV4 (4)
+  - 🇫🇷_FR_法国_IPV4
   - 防范境外势力渗透
   - '防范境外势力渗透 #1'
   - '防范境外势力渗透 #2'
@@ -1292,25 +1013,23 @@ proxy-groups:
   - https://alvin9999.com
   - 'https://alvin9999.com #1'
   - 'https://alvin9999.com #2'
-  - '@OutlineReleasedKey #3'
+  - '@OutlineReleasedKey #1'
   - 🇩🇪 1@exclavevpn
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
   - '@vasl_bashim'
-  - '@VPsave'
-  - 'Channel : @Daily_Configs'
-  - '@OutlineReleasedKey'
   - Telegram:@v2rayng3
   - '@v2ray_phoenix'
-  - '@mehrosaboran'
   - '@appsooner کانال تلگرام 🕊️'
   - 🇸🇬214601 | ⚡️Telegram = t.me/v...
-  - '@OutlineReleasedKey #1'
+  - '@OutlineReleasedKey'
+  - '@VPsave'
   - '@OutlineReleasedKey #2'
-  - '@OutlineReleasedKey #4'
+  - '@vasl_bashim #1'
   - 🛜33@oneclickvpnkeys
+  - '@OutlineReleasedKey #3'
+  - '@OutlineReleasedKey #4'
+  - '@VPsave #1'
   - '@OutlineReleasedKey #5'
-  - '@OutlineReleasedKey #6'
-  - '@OutlineReleasedKey #7'
   - 🩵+@Azarakhsh_Proxy+🩷
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
@@ -1321,16 +1040,19 @@ proxy-groups:
   - 'Telegram@vpnjey #6'
   - 'Telegram@vpnjey #7'
   - 'Telegram@vpnjey #8'
-  - '@VPsave #1'
+  - '@VPsave #2'
+  - '@VPsave #3'
+  - '@VPsave #4'
   - '@KAFING_2'
   - '@KAFING_2 #2'
   - 🛜39@oneclickvpnkeys
-  - '@OutlineReleasedKey #8'
+  - '@OutlineReleasedKey #6'
   - '@ConfigV2RayNG 🇭🇰'
-  - '@VPsave #2'
-  - '@OutlineReleasedKey #9'
-  - '@vasl_bashim #2'
+  - '🇭🇰 香港 | HKG #2'
+  - '@OutlineReleasedKey #7'
+  - '@vasl_bashim #3'
   - '@confiig_hub #1'
+  - '@VPsave #6'
   - 'Telegram@vpnjey #9'
   - 'Telegram@vpnjey #10'
   - 'Telegram@vpnjey #11'
@@ -1339,51 +1061,25 @@ proxy-groups:
   - 'Telegram@vpnjey #14'
   - 'Telegram@vpnjey #15'
   - 'Telegram@vpnjey #16'
-  - 🇺🇸US_1|3.5MB/s
-  - '🇭🇰 香港 | HKG #1'
-  - '🇭🇰 香港 | HKG #2'
-  - '🇭🇰 香港 | HKG #3'
-  - '🇭🇰 香港 | HKG #4'
-  - '🇭🇰 香港 | HKG #5'
-  - '🇭🇰 香港 | HKG #6'
-  - '🇭🇰 香港 | HKG #7'
-  - '🇭🇰 香港 | HKG #8'
-  - '🇭🇰 香港 | HKG #9'
-  - '🇭🇰 香港 | HKG #10'
-  - '🇭🇰 香港 | HKG #11'
-  - '🇭🇰 香港 | HKG #12'
-  - '🇭🇰 香港 | HKG #14'
-  - '🇭🇰 香港 | HKG #15'
-  - '🇭🇰 香港 | HKG #16'
-  - '🇭🇰 香港 | HKG #17'
-  - '🇭🇰 香港 | HKG #18'
-  - '🇭🇰 香港 | HKG #19'
-  - '🇭🇰 香港 | HKG #20'
-  - '🇭🇰 香港 | HKG #22'
-  - '🇭🇰 香港 | HKG #24'
-  - '🇭🇰 香港 | HKG #25'
-  - '🇭🇰 香港 | HKG #26'
-  - '🇭🇰 香港 | HKG #27'
-  - '🇭🇰 香港 | HKG #28'
-  - '🇭🇰 香港 | HKG #29'
-  - '🇭🇰 香港 | HKG #30'
-  - '🇭🇰 香港 | HKG #31'
-  - '🇭🇰 香港 | HKG #32'
-  - '🇭🇰 香港 | HKG #33'
-  - '🇭🇰 香港 | HKG #34'
-  - '🇭🇰 香港 | HKG #35'
-  - '🇭🇰 香港 | HKG #36'
-  - '🇭🇰 香港 | HKG #37'
-  - '🇭🇰 香港 | HKG #38'
-  - '🇭🇰 香港 | HKG #39'
+  - 台湾4|@ripaojiedian
+  - 美国|@ripaojiedian
+  - 韩国2|@ripaojiedian
+  - 日本1|@ripaojiedian
+  - 新加坡2|@ripaojiedian
+  - 🇩🇪DE_3|3.1MB/s
+  - 🇭🇰 香港 | HKG 2
+  - '🇰🇷 韩国 | KOR #1'
   - 🇰🇷 韩国 | KOR
-  - 🇸🇬 新加坡 | SGP
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
   - 🎯 全球直连
   - ermao.net | 🚀 节点选择
   - 🇺🇸_US_美国_IPV4
+  - 🇺🇸_US_美国_IPV4 (2)
+  - 🇺🇸_US_美国_IPV4 (3)
+  - 🇺🇸_US_美国_IPV4 (4)
+  - 🇫🇷_FR_法国_IPV4
   - 防范境外势力渗透
   - '防范境外势力渗透 #1'
   - '防范境外势力渗透 #2'
@@ -1397,25 +1093,23 @@ proxy-groups:
   - https://alvin9999.com
   - 'https://alvin9999.com #1'
   - 'https://alvin9999.com #2'
-  - '@OutlineReleasedKey #3'
+  - '@OutlineReleasedKey #1'
   - 🇩🇪 1@exclavevpn
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
   - '@vasl_bashim'
-  - '@VPsave'
-  - 'Channel : @Daily_Configs'
-  - '@OutlineReleasedKey'
   - Telegram:@v2rayng3
   - '@v2ray_phoenix'
-  - '@mehrosaboran'
   - '@appsooner کانال تلگرام 🕊️'
   - 🇸🇬214601 | ⚡️Telegram = t.me/v...
-  - '@OutlineReleasedKey #1'
+  - '@OutlineReleasedKey'
+  - '@VPsave'
   - '@OutlineReleasedKey #2'
-  - '@OutlineReleasedKey #4'
+  - '@vasl_bashim #1'
   - 🛜33@oneclickvpnkeys
+  - '@OutlineReleasedKey #3'
+  - '@OutlineReleasedKey #4'
+  - '@VPsave #1'
   - '@OutlineReleasedKey #5'
-  - '@OutlineReleasedKey #6'
-  - '@OutlineReleasedKey #7'
   - 🩵+@Azarakhsh_Proxy+🩷
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
@@ -1426,16 +1120,19 @@ proxy-groups:
   - 'Telegram@vpnjey #6'
   - 'Telegram@vpnjey #7'
   - 'Telegram@vpnjey #8'
-  - '@VPsave #1'
+  - '@VPsave #2'
+  - '@VPsave #3'
+  - '@VPsave #4'
   - '@KAFING_2'
   - '@KAFING_2 #2'
   - 🛜39@oneclickvpnkeys
-  - '@OutlineReleasedKey #8'
+  - '@OutlineReleasedKey #6'
   - '@ConfigV2RayNG 🇭🇰'
-  - '@VPsave #2'
-  - '@OutlineReleasedKey #9'
-  - '@vasl_bashim #2'
+  - '🇭🇰 香港 | HKG #2'
+  - '@OutlineReleasedKey #7'
+  - '@vasl_bashim #3'
   - '@confiig_hub #1'
+  - '@VPsave #6'
   - 'Telegram@vpnjey #9'
   - 'Telegram@vpnjey #10'
   - 'Telegram@vpnjey #11'
@@ -1444,51 +1141,25 @@ proxy-groups:
   - 'Telegram@vpnjey #14'
   - 'Telegram@vpnjey #15'
   - 'Telegram@vpnjey #16'
-  - 🇺🇸US_1|3.5MB/s
-  - '🇭🇰 香港 | HKG #1'
-  - '🇭🇰 香港 | HKG #2'
-  - '🇭🇰 香港 | HKG #3'
-  - '🇭🇰 香港 | HKG #4'
-  - '🇭🇰 香港 | HKG #5'
-  - '🇭🇰 香港 | HKG #6'
-  - '🇭🇰 香港 | HKG #7'
-  - '🇭🇰 香港 | HKG #8'
-  - '🇭🇰 香港 | HKG #9'
-  - '🇭🇰 香港 | HKG #10'
-  - '🇭🇰 香港 | HKG #11'
-  - '🇭🇰 香港 | HKG #12'
-  - '🇭🇰 香港 | HKG #14'
-  - '🇭🇰 香港 | HKG #15'
-  - '🇭🇰 香港 | HKG #16'
-  - '🇭🇰 香港 | HKG #17'
-  - '🇭🇰 香港 | HKG #18'
-  - '🇭🇰 香港 | HKG #19'
-  - '🇭🇰 香港 | HKG #20'
-  - '🇭🇰 香港 | HKG #22'
-  - '🇭🇰 香港 | HKG #24'
-  - '🇭🇰 香港 | HKG #25'
-  - '🇭🇰 香港 | HKG #26'
-  - '🇭🇰 香港 | HKG #27'
-  - '🇭🇰 香港 | HKG #28'
-  - '🇭🇰 香港 | HKG #29'
-  - '🇭🇰 香港 | HKG #30'
-  - '🇭🇰 香港 | HKG #31'
-  - '🇭🇰 香港 | HKG #32'
-  - '🇭🇰 香港 | HKG #33'
-  - '🇭🇰 香港 | HKG #34'
-  - '🇭🇰 香港 | HKG #35'
-  - '🇭🇰 香港 | HKG #36'
-  - '🇭🇰 香港 | HKG #37'
-  - '🇭🇰 香港 | HKG #38'
-  - '🇭🇰 香港 | HKG #39'
+  - 台湾4|@ripaojiedian
+  - 美国|@ripaojiedian
+  - 韩国2|@ripaojiedian
+  - 日本1|@ripaojiedian
+  - 新加坡2|@ripaojiedian
+  - 🇩🇪DE_3|3.1MB/s
+  - 🇭🇰 香港 | HKG 2
+  - '🇰🇷 韩国 | KOR #1'
   - 🇰🇷 韩国 | KOR
-  - 🇸🇬 新加坡 | SGP
 - name: 🍎 苹果服务
   type: select
   proxies:
   - ermao.net | 🚀 节点选择
   - 🎯 全球直连
   - 🇺🇸_US_美国_IPV4
+  - 🇺🇸_US_美国_IPV4 (2)
+  - 🇺🇸_US_美国_IPV4 (3)
+  - 🇺🇸_US_美国_IPV4 (4)
+  - 🇫🇷_FR_法国_IPV4
   - 防范境外势力渗透
   - '防范境外势力渗透 #1'
   - '防范境外势力渗透 #2'
@@ -1502,25 +1173,23 @@ proxy-groups:
   - https://alvin9999.com
   - 'https://alvin9999.com #1'
   - 'https://alvin9999.com #2'
-  - '@OutlineReleasedKey #3'
+  - '@OutlineReleasedKey #1'
   - 🇩🇪 1@exclavevpn
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
   - '@vasl_bashim'
-  - '@VPsave'
-  - 'Channel : @Daily_Configs'
-  - '@OutlineReleasedKey'
   - Telegram:@v2rayng3
   - '@v2ray_phoenix'
-  - '@mehrosaboran'
   - '@appsooner کانال تلگرام 🕊️'
   - 🇸🇬214601 | ⚡️Telegram = t.me/v...
-  - '@OutlineReleasedKey #1'
+  - '@OutlineReleasedKey'
+  - '@VPsave'
   - '@OutlineReleasedKey #2'
-  - '@OutlineReleasedKey #4'
+  - '@vasl_bashim #1'
   - 🛜33@oneclickvpnkeys
+  - '@OutlineReleasedKey #3'
+  - '@OutlineReleasedKey #4'
+  - '@VPsave #1'
   - '@OutlineReleasedKey #5'
-  - '@OutlineReleasedKey #6'
-  - '@OutlineReleasedKey #7'
   - 🩵+@Azarakhsh_Proxy+🩷
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
@@ -1531,16 +1200,19 @@ proxy-groups:
   - 'Telegram@vpnjey #6'
   - 'Telegram@vpnjey #7'
   - 'Telegram@vpnjey #8'
-  - '@VPsave #1'
+  - '@VPsave #2'
+  - '@VPsave #3'
+  - '@VPsave #4'
   - '@KAFING_2'
   - '@KAFING_2 #2'
   - 🛜39@oneclickvpnkeys
-  - '@OutlineReleasedKey #8'
+  - '@OutlineReleasedKey #6'
   - '@ConfigV2RayNG 🇭🇰'
-  - '@VPsave #2'
-  - '@OutlineReleasedKey #9'
-  - '@vasl_bashim #2'
+  - '🇭🇰 香港 | HKG #2'
+  - '@OutlineReleasedKey #7'
+  - '@vasl_bashim #3'
   - '@confiig_hub #1'
+  - '@VPsave #6'
   - 'Telegram@vpnjey #9'
   - 'Telegram@vpnjey #10'
   - 'Telegram@vpnjey #11'
@@ -1549,45 +1221,15 @@ proxy-groups:
   - 'Telegram@vpnjey #14'
   - 'Telegram@vpnjey #15'
   - 'Telegram@vpnjey #16'
-  - 🇺🇸US_1|3.5MB/s
-  - '🇭🇰 香港 | HKG #1'
-  - '🇭🇰 香港 | HKG #2'
-  - '🇭🇰 香港 | HKG #3'
-  - '🇭🇰 香港 | HKG #4'
-  - '🇭🇰 香港 | HKG #5'
-  - '🇭🇰 香港 | HKG #6'
-  - '🇭🇰 香港 | HKG #7'
-  - '🇭🇰 香港 | HKG #8'
-  - '🇭🇰 香港 | HKG #9'
-  - '🇭🇰 香港 | HKG #10'
-  - '🇭🇰 香港 | HKG #11'
-  - '🇭🇰 香港 | HKG #12'
-  - '🇭🇰 香港 | HKG #14'
-  - '🇭🇰 香港 | HKG #15'
-  - '🇭🇰 香港 | HKG #16'
-  - '🇭🇰 香港 | HKG #17'
-  - '🇭🇰 香港 | HKG #18'
-  - '🇭🇰 香港 | HKG #19'
-  - '🇭🇰 香港 | HKG #20'
-  - '🇭🇰 香港 | HKG #22'
-  - '🇭🇰 香港 | HKG #24'
-  - '🇭🇰 香港 | HKG #25'
-  - '🇭🇰 香港 | HKG #26'
-  - '🇭🇰 香港 | HKG #27'
-  - '🇭🇰 香港 | HKG #28'
-  - '🇭🇰 香港 | HKG #29'
-  - '🇭🇰 香港 | HKG #30'
-  - '🇭🇰 香港 | HKG #31'
-  - '🇭🇰 香港 | HKG #32'
-  - '🇭🇰 香港 | HKG #33'
-  - '🇭🇰 香港 | HKG #34'
-  - '🇭🇰 香港 | HKG #35'
-  - '🇭🇰 香港 | HKG #36'
-  - '🇭🇰 香港 | HKG #37'
-  - '🇭🇰 香港 | HKG #38'
-  - '🇭🇰 香港 | HKG #39'
+  - 台湾4|@ripaojiedian
+  - 美国|@ripaojiedian
+  - 韩国2|@ripaojiedian
+  - 日本1|@ripaojiedian
+  - 新加坡2|@ripaojiedian
+  - 🇩🇪DE_3|3.1MB/s
+  - 🇭🇰 香港 | HKG 2
+  - '🇰🇷 韩国 | KOR #1'
   - 🇰🇷 韩国 | KOR
-  - 🇸🇬 新加坡 | SGP
 - name: 🎯 全球直连
   type: select
   proxies:
@@ -1611,6 +1253,10 @@ proxy-groups:
   - 🎯 全球直连
   - ermao.net | ♻️ 自动选择
   - 🇺🇸_US_美国_IPV4
+  - 🇺🇸_US_美国_IPV4 (2)
+  - 🇺🇸_US_美国_IPV4 (3)
+  - 🇺🇸_US_美国_IPV4 (4)
+  - 🇫🇷_FR_法国_IPV4
   - 防范境外势力渗透
   - '防范境外势力渗透 #1'
   - '防范境外势力渗透 #2'
@@ -1624,25 +1270,23 @@ proxy-groups:
   - https://alvin9999.com
   - 'https://alvin9999.com #1'
   - 'https://alvin9999.com #2'
-  - '@OutlineReleasedKey #3'
+  - '@OutlineReleasedKey #1'
   - 🇩🇪 1@exclavevpn
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
   - '@vasl_bashim'
-  - '@VPsave'
-  - 'Channel : @Daily_Configs'
-  - '@OutlineReleasedKey'
   - Telegram:@v2rayng3
   - '@v2ray_phoenix'
-  - '@mehrosaboran'
   - '@appsooner کانال تلگرام 🕊️'
   - 🇸🇬214601 | ⚡️Telegram = t.me/v...
-  - '@OutlineReleasedKey #1'
+  - '@OutlineReleasedKey'
+  - '@VPsave'
   - '@OutlineReleasedKey #2'
-  - '@OutlineReleasedKey #4'
+  - '@vasl_bashim #1'
   - 🛜33@oneclickvpnkeys
+  - '@OutlineReleasedKey #3'
+  - '@OutlineReleasedKey #4'
+  - '@VPsave #1'
   - '@OutlineReleasedKey #5'
-  - '@OutlineReleasedKey #6'
-  - '@OutlineReleasedKey #7'
   - 🩵+@Azarakhsh_Proxy+🩷
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
@@ -1653,16 +1297,19 @@ proxy-groups:
   - 'Telegram@vpnjey #6'
   - 'Telegram@vpnjey #7'
   - 'Telegram@vpnjey #8'
-  - '@VPsave #1'
+  - '@VPsave #2'
+  - '@VPsave #3'
+  - '@VPsave #4'
   - '@KAFING_2'
   - '@KAFING_2 #2'
   - 🛜39@oneclickvpnkeys
-  - '@OutlineReleasedKey #8'
+  - '@OutlineReleasedKey #6'
   - '@ConfigV2RayNG 🇭🇰'
-  - '@VPsave #2'
-  - '@OutlineReleasedKey #9'
-  - '@vasl_bashim #2'
+  - '🇭🇰 香港 | HKG #2'
+  - '@OutlineReleasedKey #7'
+  - '@vasl_bashim #3'
   - '@confiig_hub #1'
+  - '@VPsave #6'
   - 'Telegram@vpnjey #9'
   - 'Telegram@vpnjey #10'
   - 'Telegram@vpnjey #11'
@@ -1671,45 +1318,15 @@ proxy-groups:
   - 'Telegram@vpnjey #14'
   - 'Telegram@vpnjey #15'
   - 'Telegram@vpnjey #16'
-  - 🇺🇸US_1|3.5MB/s
-  - '🇭🇰 香港 | HKG #1'
-  - '🇭🇰 香港 | HKG #2'
-  - '🇭🇰 香港 | HKG #3'
-  - '🇭🇰 香港 | HKG #4'
-  - '🇭🇰 香港 | HKG #5'
-  - '🇭🇰 香港 | HKG #6'
-  - '🇭🇰 香港 | HKG #7'
-  - '🇭🇰 香港 | HKG #8'
-  - '🇭🇰 香港 | HKG #9'
-  - '🇭🇰 香港 | HKG #10'
-  - '🇭🇰 香港 | HKG #11'
-  - '🇭🇰 香港 | HKG #12'
-  - '🇭🇰 香港 | HKG #14'
-  - '🇭🇰 香港 | HKG #15'
-  - '🇭🇰 香港 | HKG #16'
-  - '🇭🇰 香港 | HKG #17'
-  - '🇭🇰 香港 | HKG #18'
-  - '🇭🇰 香港 | HKG #19'
-  - '🇭🇰 香港 | HKG #20'
-  - '🇭🇰 香港 | HKG #22'
-  - '🇭🇰 香港 | HKG #24'
-  - '🇭🇰 香港 | HKG #25'
-  - '🇭🇰 香港 | HKG #26'
-  - '🇭🇰 香港 | HKG #27'
-  - '🇭🇰 香港 | HKG #28'
-  - '🇭🇰 香港 | HKG #29'
-  - '🇭🇰 香港 | HKG #30'
-  - '🇭🇰 香港 | HKG #31'
-  - '🇭🇰 香港 | HKG #32'
-  - '🇭🇰 香港 | HKG #33'
-  - '🇭🇰 香港 | HKG #34'
-  - '🇭🇰 香港 | HKG #35'
-  - '🇭🇰 香港 | HKG #36'
-  - '🇭🇰 香港 | HKG #37'
-  - '🇭🇰 香港 | HKG #38'
-  - '🇭🇰 香港 | HKG #39'
+  - 台湾4|@ripaojiedian
+  - 美国|@ripaojiedian
+  - 韩国2|@ripaojiedian
+  - 日本1|@ripaojiedian
+  - 新加坡2|@ripaojiedian
+  - 🇩🇪DE_3|3.1MB/s
+  - 🇭🇰 香港 | HKG 2
+  - '🇰🇷 韩国 | KOR #1'
   - 🇰🇷 韩国 | KOR
-  - 🇸🇬 新加坡 | SGP
 rule-providers:
   LocalAreaNetwork:
     type: http
