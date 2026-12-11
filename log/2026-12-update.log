@@ -257,3 +257,10 @@
 [2026-12-10 10:45:19] [INFO] 识别到有效的 v2ray 订阅
 [2026-12-10 10:45:19] [INFO] ProxyPool：获取 clash, v2ray
 [2026-12-10 10:45:21] [INFO] 已更新：clash.yml, v2ray.txt
+[2026-12-11 13:39:32] [WARN] 长风分享采集失败：HTTPError，继续其他来源
+[2026-12-11 13:39:33] [INFO] 识别到有效的 clash 订阅
+[2026-12-11 13:39:33] [INFO] NoMoreWalls：获取 clash
+[2026-12-11 13:39:34] [INFO] 识别到有效的 clash 订阅
+[2026-12-11 13:39:34] [INFO] 识别到有效的 v2ray 订阅
+[2026-12-11 13:39:34] [INFO] ProxyPool：获取 clash, v2ray
+[2026-12-11 13:39:37] [INFO] 已更新：clash.yml, v2ray.txt
