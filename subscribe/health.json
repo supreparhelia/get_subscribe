@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-12-28T22:14:06.215653+00:00",
+  "checked_at": "2026-12-29T06:43:33.695346+00:00",
   "method": "TCP connect",
   "timeout_seconds": 3,
-  "unique_endpoints": 405,
+  "unique_endpoints": 445,
   "counts": {
     "reachable": {
-      "clash": 446,
-      "v2ray": 507
+      "clash": 492,
+      "v2ray": 581
     },
     "unreachable": {
-      "clash": 6,
-      "v2ray": 14
+      "clash": 10,
+      "v2ray": 13
     },
     "untested": {
-      "clash": 86,
-      "v2ray": 60
+      "clash": 77,
+      "v2ray": 63
     }
   }
 }
